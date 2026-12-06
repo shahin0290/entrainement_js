@@ -1,4 +1,55 @@
 .fakeimg {
-    height: 200px;
-    background: #aaa;
-  }
+  height: 200px;
+  background: #aaa;
+}
+
+.body-field {
+  font-family: sans-serif;
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+textarea {
+  width: 100%;
+  min-height: 180px;
+  font-family: monospace;
+}
+
+pre {
+  padding: 12px;
+  background: #f2f2f2;
+  white-space: pre-wrap;
+  margin-top: 20px;
+  margin-left: 10px;
+}
+
+#run {
+  margin-top: 20px;
+}
+
+.result {
+  margin-top: 30px;
+  margin-left: 10px;
+  color: #333;
+}
+
+.formes {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.forme-buttons {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+#changeColor,
+#resetSquare {
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
